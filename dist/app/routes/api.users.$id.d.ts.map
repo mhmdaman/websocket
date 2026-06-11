@@ -1,0 +1,1 @@
+{"version":3,"file":"api.users.$id.d.ts","sourceRoot":"","sources":["../../../app/routes/api.users.$id.ts"],"names":[],"mappings":"AAAA,OAAO,EAAQ,KAAK,kBAAkB,EAAE,KAAK,kBAAkB,EAAE,MAAM,iBAAiB,CAAC;AAQzF,wBAAsB,MAAM,CAAC,EAAE,MAAM,EAAE,EAAE,kBAAkB;;;;;;;;;;;IAY1D;AAED,wBAAsB,MAAM,CAAC,EAAE,OAAO,EAAE,MAAM,EAAE,EAAE,kBAAkB;;;;;;;;;;;;;IAsBnE"}
