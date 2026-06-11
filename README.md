@@ -6,7 +6,7 @@ It is designed to be plugged into any app (HRMS, ERP, E-commerce, Banking, 3D co
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Installation
 Install the gateway dependencies:
